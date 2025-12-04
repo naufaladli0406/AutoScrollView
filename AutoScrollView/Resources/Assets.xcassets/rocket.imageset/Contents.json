@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "20251015_1334_Gambar Roket Sederhana_remix_01k7k9636yetw95rn77n6vs8j3.png",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
